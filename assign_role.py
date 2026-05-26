@@ -14,9 +14,10 @@ Kullanım:
 
 import discord
 import asyncio
+import os
 
 # ─── AYARLAR ───────────────────────────────────────────────────────────────────
-BOT_TOKEN          = "MTUwODg0OTA4ODU0MjY3MDk2OQ.GnpKId.xaZ0HydVwOOxqo4jOoMMA7_mQipBPnC0fJg3TU"   # Discord Developer Portal > Bot > Token
+BOT_TOKEN = os.environ.get("MTUwODg0OTA4ODU0MjY3MDk2OQ.Gw6CG2.D2zVFM8ufwimlY2TSmR54NXpz1phcY4HDCe3rE")  # Discord Developer Portal > Bot > Token
 GUILD_ID           = 1412364721029382176           # Sunucu ID (sağ tık → ID Kopyala)
 WELCOME_CHANNEL_ID = 1508863719663337482         # Hoşgeldin mesajının atılacağı kanal ID'si
 ROLE_NAME          = "Cheater"
