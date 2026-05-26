@@ -14,7 +14,6 @@ Kullanım:
 
 import discord
 import asyncio
-import os
 
 # ─── AYARLAR ───────────────────────────────────────────────────────────────────
 BOT_TOKEN = "MTUwODg0OTA4ODU0MjY3MDk2OQ.Gw6CG2.D2zVFM8ufwimlY2TSmR54NXpz1phcY4HDCe3rE"  # Discord Developer Portal > Bot > Token
